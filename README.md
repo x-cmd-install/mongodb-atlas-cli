@@ -14,13 +14,13 @@ x install mongodb-atlas-cli
 
 ## Code insight
 
-Total: **445,129** lines of code across **2108** files in the top 5 languages.
+Total: **445,106** lines of code across **2107** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 263,095 | 35 | 2,052 | 124 |
-| Go | 177,217 | 24,719 | 26,205 | 1477 |
-| Json | 2,657 | 0 | 1 | 54 |
+| Yaml | 263,085 | 35 | 2,052 | 124 |
+| Go | 177,218 | 24,720 | 26,206 | 1477 |
+| Json | 2,643 | 0 | 1 | 53 |
 | Sh | 1,034 | 541 | 222 | 418 |
 | Dockerfile | 729 | 4 | 203 | 35 |
 
@@ -33,7 +33,7 @@ Total: **445,129** lines of code across **2108** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.60.1` (2026-11-19)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 23
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **445,129** lines of code across **2108** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 183 · **Merged PRs**: 4421 · **Open PRs**: 5 · **Closed issues**: 129 · **Open issues**: 0 · **Commits**: 4474
+- **Releases**: 183 · **Merged PRs**: 4423 · **Open PRs**: 4 · **Closed issues**: 129 · **Open issues**: 0 · **Commits**: 4476
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 92 | 5 | 0 | 0 | 64 |
-| last60d | 2026-10-02 | 7 | 178 | 5 | 0 | 0 | 158 |
-| 90d | 2026-09-02 | 9 | 239 | 5 | 0 | 0 | 233 |
-| last180d | 2026-06-04 | 14 | 347 | 5 | 16 | 0 | 345 |
-| 360d | 2025-12-06 | 24 | 575 | 5 | 24 | 0 | 570 |
-| last720d | 2024-12-11 | 54 | 1337 | 5 | 59 | 0 | 1275 |
+| 30d | 2026-11-02 | 2 | 90 | 4 | 0 | 0 | 66 |
+| last60d | 2026-10-03 | 7 | 180 | 4 | 0 | 0 | 160 |
+| 90d | 2026-09-03 | 9 | 241 | 4 | 0 | 0 | 235 |
+| last180d | 2026-06-05 | 14 | 349 | 4 | 16 | 0 | 347 |
+| 360d | 2025-12-07 | 24 | 577 | 4 | 24 | 0 | 572 |
+| last720d | 2024-12-12 | 54 | 1336 | 4 | 59 | 0 | 1276 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for mongodb-atlas-cli lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:24:54Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:37:31Z._
