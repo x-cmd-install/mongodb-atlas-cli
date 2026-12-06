@@ -48,12 +48,12 @@ Total: **445,146** lines of code across **2107** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 3 | 71 | 4 | 0 | 0 | 70 |
-| last60d | 2026-10-06 | 8 | 171 | 4 | 0 | 0 | 164 |
-| 90d | 2026-09-06 | 10 | 244 | 4 | 0 | 0 | 239 |
-| last180d | 2026-06-08 | 15 | 351 | 4 | 16 | 0 | 351 |
-| 360d | 2025-12-10 | 25 | 573 | 4 | 24 | 0 | 576 |
-| last720d | 2024-12-15 | 55 | 1335 | 4 | 59 | 0 | 1269 |
+| 30d | 2026-11-06 | 3 | 64 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 8 | 169 | 4 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 10 | 244 | 4 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 15 | 348 | 4 | 16 | 0 | 0 |
+| 360d | 2025-12-11 | 25 | 572 | 4 | 24 | 0 | 0 |
+| last720d | 2024-12-16 | 55 | 1334 | 4 | 59 | 0 | 1269 |
 
 ## Release assets
 
@@ -83,6 +83,15 @@ Total: **445,146** lines of code across **2107** files in the top 5 languages.
 | [mongodb-atlas_1.60.2_linux_all.rpm.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas_1.60.2_linux_all.rpm.sig) | 833 B | `other` |
 | [sbom.json](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/sbom.json) | 151.4 KiB | `other` |
 
+## Distribution status
+
+Reported by **10** distros on [repology.org](https://repology.org/project/mongodb-atlas-cli). **2** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.60.2` | ✅ latest |
+| Nix unstable | `1.60.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for mongodb-atlas-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mongodb-atlas-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -92,4 +101,4 @@ Install metadata for mongodb-atlas-cli lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:17:28Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:09:46Z._
