@@ -4,7 +4,7 @@
   visiblename: mongodb-atlas-cli-bin
   version: 1.60.1
   origversion: 1.60.1-1
-  status: newest
+  status: outdated
   summary: MongoDB Atlas CLI
   maintainers:
     - ogarcia@aur
@@ -15,12 +15,12 @@
   visiblename: MongoDB Atlas CLI
   version: 1.60.1
   origversion: null
-  status: newest
+  status: outdated
   summary: The Atlas CLI is a unified command line tool for MongoDB Atlas
 - repo: homebrew
   srcname: mongodb-atlas-cli
   visiblename: mongodb-atlas-cli
-  version: 1.60.1
+  version: 1.60.2
   origversion: null
   status: newest
   summary: Atlas CLI enables you to manage your MongoDB Atlas
@@ -66,10 +66,21 @@
     - iamanaws@httpd.dev
   licenses:
     - Apache-2.0
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: mongodb-atlas-cli
   visiblename: mongodb-atlas-cli
   version: 1.59.1
+  origversion: null
+  status: outdated
+  summary: CLI utility to manage MongoDB Atlas from the terminal
+  maintainers:
+    - iamanaws@httpd.dev
+  licenses:
+    - Apache-2.0
+- repo: nix_unstable
+  srcname: mongodb-atlas-cli
+  visiblename: mongodb-atlas-cli
+  version: 1.60.1
   origversion: null
   status: outdated
   summary: CLI utility to manage MongoDB Atlas from the terminal
@@ -81,7 +92,7 @@
   subrepo: main
   binname: mongodb-atlas-cli
   visiblename: mongodb-atlas-cli
-  version: 1.60.1
+  version: 1.60.2
   origversion: null
   status: newest
   licenses:
