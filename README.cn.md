@@ -14,15 +14,15 @@ x install mongodb-atlas-cli
 
 ## 代码洞察
 
-合计: **447,010** 行代码（覆盖前 5 种语言、共 **2120** 个文件）。
+合计: **447,465** 行代码（覆盖前 5 种语言、共 **2124** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Yaml | 263,117 | 38 | 2,052 | 125 |
-| Go | 177,990 | 24,819 | 26,291 | 1482 |
-| Json | 3,743 | 0 | 1 | 60 |
-| Sh | 1,034 | 541 | 222 | 418 |
-| Dockerfile | 729 | 4 | 203 | 35 |
+| Go | 178,270 | 24,879 | 26,319 | 1485 |
+| Json | 3,931 | 0 | 1 | 61 |
+| Sh | 1,034 | 550 | 222 | 418 |
+| Dockerfile | 716 | 4 | 202 | 35 |
 
 ## 源代码
 
@@ -33,27 +33,27 @@ x install mongodb-atlas-cli
 ## 发布
 
 - **最新版本**: `v1.60.2` (2026-12-03)
-- **最近提交**: 2026-12-08
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 23 个
 
 ## 流行度
 
-- **Star**: 189 · **Fork**: 97 · **开放 issue**: 129 · **贡献者**: 162
+- **Star**: 189 · **Fork**: 96 · **开放 issue**: 129 · **贡献者**: 162
 
 ## 累计统计
 
-- **发布数**: 184 · **已合并 PR**: 4435 · **开放 PR**: 10 · **已关闭 issue**: 129 · **开放 issue**: 0 · **提交数**: 4488
+- **发布数**: 184 · **已合并 PR**: 4437 · **开放 PR**: 9 · **已关闭 issue**: 129 · **开放 issue**: 0 · **提交数**: 4490
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 72 | 10 | 0 | 0 | 59 |
-| last60d | 2026-10-09 | 8 | 156 | 10 | 0 | 0 | 139 |
-| 90d | 2026-09-09 | 10 | 242 | 10 | 0 | 0 | 234 |
-| last180d | 2026-06-11 | 15 | 355 | 10 | 16 | 0 | 355 |
-| 360d | 2025-12-13 | 25 | 580 | 10 | 24 | 0 | 582 |
-| last720d | 2024-12-18 | 55 | 1327 | 10 | 59 | 0 | 1274 |
+| 30d | 2026-11-09 | 3 | 72 | 9 | 0 | 0 | 61 |
+| last60d | 2026-10-10 | 6 | 158 | 9 | 0 | 0 | 141 |
+| 90d | 2026-09-10 | 10 | 243 | 9 | 0 | 0 | 236 |
+| last180d | 2026-06-12 | 14 | 357 | 9 | 16 | 0 | 357 |
+| 360d | 2025-12-14 | 25 | 582 | 9 | 24 | 0 | 584 |
+| last720d | 2024-12-19 | 54 | 1322 | 9 | 59 | 0 | 1275 |
 
 ## Release 资产
 
@@ -83,15 +83,6 @@ x install mongodb-atlas-cli
 | [mongodb-atlas_1.60.2_linux_all.rpm.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas_1.60.2_linux_all.rpm.sig) | 833 B | `other` |
 | [sbom.json](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/sbom.json) | 151.4 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/mongodb-atlas-cli) 上共有 **10** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.60.2` | ✅ latest |
-| Nix unstable | `1.60.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 mongodb-atlas-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `mongodb-atlas-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -101,4 +92,4 @@ mongodb-atlas-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T11:19:00Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T12:31:33Z._
