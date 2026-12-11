@@ -19,7 +19,7 @@ Total: **450,956** lines of code across **2154** files in the top 5 languages.
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Yaml | 265,062 | 61 | 2,070 | 128 |
-| Go | 179,744 | 25,091 | 26,483 | 1495 |
+| Go | 179,744 | 25,090 | 26,484 | 1495 |
 | Json | 3,983 | 0 | 1 | 67 |
 | Sh | 1,036 | 550 | 222 | 420 |
 | Dockerfile | 734 | 4 | 211 | 44 |
@@ -33,7 +33,7 @@ Total: **450,956** lines of code across **2154** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.60.2` (2026-12-03)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 23
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **450,956** lines of code across **2154** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 184 · **Merged PRs**: 4444 · **Open PRs**: 5 · **Closed issues**: 129 · **Open issues**: 0 · **Commits**: 4497
+- **Releases**: 184 · **Merged PRs**: 4455 · **Open PRs**: 3 · **Closed issues**: 129 · **Open issues**: 0 · **Commits**: 4508
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 71 | 5 | 0 | 0 | 68 |
-| last60d | 2026-10-11 | 6 | 165 | 5 | 0 | 0 | 148 |
-| 90d | 2026-09-11 | 9 | 250 | 5 | 0 | 0 | 243 |
-| last180d | 2026-06-13 | 14 | 364 | 5 | 16 | 0 | 364 |
-| 360d | 2025-12-15 | 25 | 588 | 5 | 24 | 0 | 591 |
-| last720d | 2024-12-20 | 54 | 1322 | 5 | 59 | 0 | 1278 |
+| 30d | 2026-11-11 | 3 | 79 | 3 | 0 | 0 | 79 |
+| last60d | 2026-10-12 | 6 | 168 | 3 | 0 | 0 | 159 |
+| 90d | 2026-09-12 | 9 | 261 | 3 | 0 | 0 | 254 |
+| last180d | 2026-06-14 | 14 | 375 | 3 | 16 | 0 | 375 |
+| 360d | 2025-12-16 | 25 | 594 | 3 | 24 | 0 | 602 |
+| last720d | 2024-12-21 | 54 | 1333 | 3 | 59 | 0 | 1286 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for mongodb-atlas-cli lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:26:08Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:05:46Z._
