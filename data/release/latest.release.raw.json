@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1288,
       "digest": "sha256:71665d37face12c851975520f823cd8543c38482e226b5bd8dfe589330537cce",
-      "download_count": 85,
+      "download_count": 101,
       "created_at": "2026-12-03T15:45:22Z",
       "updated_at": "2026-12-03T15:45:22Z",
       "browser_download_url": "https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/checksums.txt"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 18297472,
       "digest": "sha256:9e5b829bace3f040161d18f8307662a64dfc117381c64d4e6f694dff82631880",
-      "download_count": 26,
+      "download_count": 29,
       "created_at": "2026-12-03T15:45:14Z",
       "updated_at": "2026-12-03T15:45:15Z",
       "browser_download_url": "https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_linux_x86_64.deb"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 18305810,
       "digest": "sha256:596564ae1bac71f46db68f4b469e36e62dfc5f2f5e982b22c2004a81fddb2dba",
-      "download_count": 16,
+      "download_count": 18,
       "created_at": "2026-12-03T15:45:19Z",
       "updated_at": "2026-12-03T15:45:20Z",
       "browser_download_url": "https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_linux_x86_64.rpm"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 18362821,
       "digest": "sha256:388d79d335407dca75dac0ce3b52a3a2f7bb6cc87e41a41111d0ec35750abd07",
-      "download_count": 442,
+      "download_count": 487,
       "created_at": "2026-12-03T15:45:07Z",
       "updated_at": "2026-12-03T15:45:08Z",
       "browser_download_url": "https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_linux_x86_64.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 17808178,
       "digest": "sha256:70a179247f6050bb3d5c2e10c6ba7a12d0c11fb111727b63976e492f4eecf6e6",
-      "download_count": 48,
+      "download_count": 64,
       "created_at": "2026-12-03T15:45:11Z",
       "updated_at": "2026-12-03T15:45:12Z",
       "browser_download_url": "https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_macos_arm64.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 19562043,
       "digest": "sha256:60835b236581c2094b9d6a79f35175bd25839f1fbcaa57408248005fc14b7e3a",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-03T15:45:10Z",
       "updated_at": "2026-12-03T15:45:11Z",
       "browser_download_url": "https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_macos_x86_64.zip"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 18792448,
       "digest": "sha256:a90e188abe5bd530d15c44870d66b9f335e6623340c5c6cd9f39b60212c6513f",
-      "download_count": 136,
+      "download_count": 153,
       "created_at": "2026-12-03T15:45:29Z",
       "updated_at": "2026-12-03T15:45:30Z",
       "browser_download_url": "https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_windows_x86_64.msi"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 19101337,
       "digest": "sha256:d3651b3d21dbf8960d8f1d8156de986c2f6686dff1fcd1f341a87ea841791e33",
-      "download_count": 44,
+      "download_count": 53,
       "created_at": "2026-12-03T15:45:13Z",
       "updated_at": "2026-12-03T15:45:14Z",
       "browser_download_url": "https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_windows_x86_64.zip"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 590,
       "digest": "sha256:688e3fbf9510a051f073e32fdccb9fa35d34a1d49afa9fa9f06a7630358761e7",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-03T15:45:20Z",
       "updated_at": "2026-12-03T15:45:20Z",
       "browser_download_url": "https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas_1.60.2_linux_all.deb"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 155045,
       "digest": "sha256:e0346ec839d0a082a0b431b989feee8e5a1901d8d571eefb199b0b4143d75140",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-03T15:45:31Z",
       "updated_at": "2026-12-03T15:45:31Z",
       "browser_download_url": "https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/sbom.json"
