@@ -19,7 +19,7 @@ Total: **450,956** lines of code across **2154** files in the top 5 languages.
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Yaml | 265,062 | 61 | 2,070 | 128 |
-| Go | 179,744 | 25,090 | 26,484 | 1495 |
+| Go | 179,744 | 25,091 | 26,484 | 1495 |
 | Json | 3,983 | 0 | 1 | 67 |
 | Sh | 1,036 | 550 | 222 | 420 |
 | Dockerfile | 734 | 4 | 211 | 44 |
@@ -42,18 +42,18 @@ Total: **450,956** lines of code across **2154** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 184 · **Merged PRs**: 4455 · **Open PRs**: 3 · **Closed issues**: 129 · **Open issues**: 0 · **Commits**: 4508
+- **Releases**: 184 · **Merged PRs**: 4456 · **Open PRs**: 2 · **Closed issues**: 129 · **Open issues**: 0 · **Commits**: 4509
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 3 | 79 | 3 | 0 | 0 | 79 |
-| last60d | 2026-10-12 | 6 | 168 | 3 | 0 | 0 | 159 |
-| 90d | 2026-09-12 | 9 | 261 | 3 | 0 | 0 | 254 |
-| last180d | 2026-06-14 | 14 | 375 | 3 | 16 | 0 | 375 |
-| 360d | 2025-12-16 | 25 | 594 | 3 | 24 | 0 | 602 |
-| last720d | 2024-12-21 | 54 | 1333 | 3 | 59 | 0 | 1286 |
+| 30d | 2026-11-12 | 3 | 78 | 2 | 0 | 0 | 80 |
+| last60d | 2026-10-13 | 6 | 167 | 2 | 0 | 0 | 160 |
+| 90d | 2026-09-13 | 9 | 262 | 2 | 0 | 0 | 255 |
+| last180d | 2026-06-15 | 14 | 376 | 2 | 16 | 0 | 376 |
+| 360d | 2025-12-17 | 25 | 595 | 2 | 24 | 0 | 603 |
+| last720d | 2024-12-22 | 54 | 1334 | 2 | 59 | 0 | 1287 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for mongodb-atlas-cli lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:05:46Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:01:39Z._
