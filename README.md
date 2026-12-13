@@ -38,7 +38,7 @@ Total: **450,956** lines of code across **2154** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 189 · **Forks**: 96 · **Open issues**: 129 · **Contributors**: 162
+- **Stars**: 189 · **Forks**: 97 · **Open issues**: 129 · **Contributors**: 162
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **450,956** lines of code across **2154** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 3 | 78 | 2 | 0 | 0 | 80 |
-| last60d | 2026-10-13 | 6 | 167 | 2 | 0 | 0 | 160 |
-| 90d | 2026-09-13 | 9 | 262 | 2 | 0 | 0 | 255 |
-| last180d | 2026-06-15 | 14 | 376 | 2 | 16 | 0 | 376 |
-| 360d | 2025-12-17 | 25 | 595 | 2 | 24 | 0 | 603 |
-| last720d | 2024-12-22 | 54 | 1334 | 2 | 59 | 0 | 1287 |
+| 30d | 2026-11-13 | 2 | 74 | 2 | 0 | 0 | 60 |
+| last60d | 2026-10-14 | 5 | 162 | 2 | 0 | 0 | 139 |
+| 90d | 2026-09-14 | 9 | 258 | 2 | 0 | 0 | 237 |
+| last180d | 2026-06-16 | 14 | 373 | 2 | 16 | 0 | 371 |
+| 360d | 2025-12-18 | 25 | 595 | 2 | 24 | 0 | 594 |
+| last720d | 2024-12-23 | 54 | 1333 | 2 | 59 | 0 | 1287 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for mongodb-atlas-cli lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:01:39Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:40:44Z._
