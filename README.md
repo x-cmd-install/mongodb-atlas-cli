@@ -14,12 +14,12 @@ x install mongodb-atlas-cli
 
 ## Code insight
 
-Total: **450,956** lines of code across **2154** files in the top 5 languages.
+Total: **450,989** lines of code across **2154** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 265,062 | 61 | 2,070 | 128 |
-| Go | 179,744 | 25,091 | 26,484 | 1495 |
+| Yaml | 265,088 | 61 | 2,072 | 128 |
+| Go | 179,751 | 25,091 | 26,484 | 1495 |
 | Json | 3,983 | 0 | 1 | 67 |
 | Sh | 1,036 | 550 | 222 | 420 |
 | Dockerfile | 734 | 4 | 211 | 44 |
@@ -33,7 +33,7 @@ Total: **450,956** lines of code across **2154** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.60.2` (2026-12-03)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-14
 - **Assets in release**: 23
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **450,956** lines of code across **2154** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 184 · **Merged PRs**: 4456 · **Open PRs**: 2 · **Closed issues**: 129 · **Open issues**: 0 · **Commits**: 4509
+- **Releases**: 184 · **Merged PRs**: 4457 · **Open PRs**: 2 · **Closed issues**: 129 · **Open issues**: 0 · **Commits**: 4510
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 74 | 2 | 0 | 0 | 60 |
-| last60d | 2026-10-14 | 5 | 162 | 2 | 0 | 0 | 139 |
-| 90d | 2026-09-14 | 9 | 258 | 2 | 0 | 0 | 237 |
-| last180d | 2026-06-16 | 14 | 373 | 2 | 16 | 0 | 371 |
-| 360d | 2025-12-18 | 25 | 595 | 2 | 24 | 0 | 594 |
-| last720d | 2024-12-23 | 54 | 1333 | 2 | 59 | 0 | 1287 |
+| 30d | 2026-11-14 | 2 | 75 | 2 | 0 | 0 | 61 |
+| last60d | 2026-10-15 | 5 | 162 | 2 | 0 | 0 | 140 |
+| 90d | 2026-09-15 | 9 | 247 | 2 | 0 | 0 | 238 |
+| last180d | 2026-06-17 | 14 | 374 | 2 | 16 | 0 | 372 |
+| 360d | 2025-12-19 | 25 | 596 | 2 | 24 | 0 | 595 |
+| last720d | 2024-12-24 | 54 | 1330 | 2 | 59 | 0 | 1283 |
 
 ## Release assets
 
@@ -83,6 +83,15 @@ Total: **450,956** lines of code across **2154** files in the top 5 languages.
 | [mongodb-atlas_1.60.2_linux_all.rpm.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas_1.60.2_linux_all.rpm.sig) | 833 B | `other` |
 | [sbom.json](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/sbom.json) | 151.4 KiB | `other` |
 
+## Distribution status
+
+Reported by **10** distros on [repology.org](https://repology.org/project/mongodb-atlas-cli). **5** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.60.2` | ✅ latest |
+| Nix unstable | `1.60.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for mongodb-atlas-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mongodb-atlas-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -92,4 +101,4 @@ Install metadata for mongodb-atlas-cli lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:40:44Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:25:34Z._
