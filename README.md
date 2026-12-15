@@ -33,27 +33,27 @@ Total: **450,989** lines of code across **2154** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.60.2` (2026-12-03)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 23
 
 ## Popularity
 
-- **Stars**: 189 · **Forks**: 97 · **Open issues**: 129 · **Contributors**: 162
+- **Stars**: 190 · **Forks**: 97 · **Open issues**: 129 · **Contributors**: 162
 
 ## Totals (cumulative)
 
-- **Releases**: 184 · **Merged PRs**: 4457 · **Open PRs**: 2 · **Closed issues**: 129 · **Open issues**: 0 · **Commits**: 4510
+- **Releases**: 184 · **Merged PRs**: 4461 · **Open PRs**: 10 · **Closed issues**: 129 · **Open issues**: 0 · **Commits**: 4514
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 75 | 2 | 0 | 0 | 61 |
-| last60d | 2026-10-15 | 5 | 162 | 2 | 0 | 0 | 140 |
-| 90d | 2026-09-15 | 9 | 247 | 2 | 0 | 0 | 238 |
-| last180d | 2026-06-17 | 14 | 374 | 2 | 16 | 0 | 372 |
-| 360d | 2025-12-19 | 25 | 596 | 2 | 24 | 0 | 595 |
-| last720d | 2024-12-24 | 54 | 1330 | 2 | 59 | 0 | 1283 |
+| 30d | 2026-11-15 | 2 | 79 | 10 | 0 | 0 | 65 |
+| last60d | 2026-10-16 | 5 | 163 | 10 | 0 | 0 | 144 |
+| 90d | 2026-09-16 | 9 | 249 | 10 | 0 | 0 | 242 |
+| last180d | 2026-06-18 | 14 | 378 | 10 | 16 | 0 | 376 |
+| 360d | 2025-12-20 | 25 | 600 | 10 | 24 | 0 | 599 |
+| last720d | 2024-12-25 | 54 | 1334 | 10 | 59 | 0 | 1283 |
 
 ## Release assets
 
@@ -83,15 +83,6 @@ Total: **450,989** lines of code across **2154** files in the top 5 languages.
 | [mongodb-atlas_1.60.2_linux_all.rpm.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas_1.60.2_linux_all.rpm.sig) | 833 B | `other` |
 | [sbom.json](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/sbom.json) | 151.4 KiB | `other` |
 
-## Distribution status
-
-Reported by **10** distros on [repology.org](https://repology.org/project/mongodb-atlas-cli). **5** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.60.2` | ✅ latest |
-| Nix unstable | `1.60.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for mongodb-atlas-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mongodb-atlas-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -101,4 +92,4 @@ Install metadata for mongodb-atlas-cli lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:25:34Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:15:39Z._
