@@ -14,11 +14,11 @@ x install mongodb-atlas-cli
 
 ## Code insight
 
-Total: **451,060** lines of code across **2155** files in the top 5 languages.
+Total: **451,080** lines of code across **2155** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 265,088 | 61 | 2,072 | 128 |
+| Yaml | 265,108 | 61 | 2,072 | 128 |
 | Go | 179,802 | 25,094 | 26,492 | 1495 |
 | Json | 3,983 | 0 | 1 | 67 |
 | Sh | 1,052 | 572 | 228 | 421 |
@@ -33,7 +33,7 @@ Total: **451,060** lines of code across **2155** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.60.2` (2026-12-03)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 - **Assets in release**: 23
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **451,060** lines of code across **2155** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 184 · **Merged PRs**: 4465 · **Open PRs**: 6 · **Closed issues**: 129 · **Open issues**: 0 · **Commits**: 4518
+- **Releases**: 184 · **Merged PRs**: 4467 · **Open PRs**: 5 · **Closed issues**: 129 · **Open issues**: 0 · **Commits**: 4520
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 82 | 6 | 0 | 0 | 69 |
-| last60d | 2026-10-17 | 5 | 167 | 6 | 0 | 0 | 148 |
-| 90d | 2026-09-17 | 9 | 252 | 6 | 0 | 0 | 246 |
-| last180d | 2026-06-19 | 14 | 382 | 6 | 16 | 0 | 380 |
-| 360d | 2025-12-21 | 25 | 604 | 6 | 24 | 0 | 603 |
-| last720d | 2024-12-26 | 54 | 1338 | 6 | 59 | 0 | 1287 |
+| 30d | 2026-11-17 | 2 | 73 | 5 | 0 | 0 | 71 |
+| last60d | 2026-10-18 | 5 | 169 | 5 | 0 | 0 | 150 |
+| 90d | 2026-09-18 | 9 | 253 | 5 | 0 | 0 | 248 |
+| last180d | 2026-06-20 | 14 | 384 | 5 | 16 | 0 | 382 |
+| 360d | 2025-12-22 | 25 | 603 | 5 | 24 | 0 | 605 |
+| last720d | 2024-12-27 | 54 | 1339 | 5 | 59 | 0 | 1289 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for mongodb-atlas-cli lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:26:26Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:38:17Z._
