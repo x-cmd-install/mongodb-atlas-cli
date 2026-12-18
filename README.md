@@ -14,12 +14,12 @@ x install mongodb-atlas-cli
 
 ## Code insight
 
-Total: **451,080** lines of code across **2155** files in the top 5 languages.
+Total: **451,091** lines of code across **2155** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Yaml | 265,108 | 61 | 2,072 | 128 |
-| Go | 179,802 | 25,094 | 26,492 | 1495 |
+| Go | 179,813 | 25,094 | 26,493 | 1495 |
 | Json | 3,983 | 0 | 1 | 67 |
 | Sh | 1,052 | 572 | 228 | 421 |
 | Dockerfile | 734 | 4 | 211 | 44 |
@@ -32,56 +32,56 @@ Total: **451,080** lines of code across **2155** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.60.2` (2026-12-03)
+- **Latest**: `v1.60.3` (2026-12-17)
 - **Last commit**: 2026-12-17
 - **Assets in release**: 23
 
 ## Popularity
 
-- **Stars**: 190 · **Forks**: 97 · **Open issues**: 129 · **Contributors**: 162
+- **Stars**: 190 · **Forks**: 98 · **Open issues**: 129 · **Contributors**: 162
 
 ## Totals (cumulative)
 
-- **Releases**: 184 · **Merged PRs**: 4467 · **Open PRs**: 5 · **Closed issues**: 129 · **Open issues**: 0 · **Commits**: 4520
+- **Releases**: 185 · **Merged PRs**: 4472 · **Open PRs**: 5 · **Closed issues**: 129 · **Open issues**: 0 · **Commits**: 4525
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 2 | 73 | 5 | 0 | 0 | 71 |
-| last60d | 2026-10-18 | 5 | 169 | 5 | 0 | 0 | 150 |
-| 90d | 2026-09-18 | 9 | 253 | 5 | 0 | 0 | 248 |
-| last180d | 2026-06-20 | 14 | 384 | 5 | 16 | 0 | 382 |
-| 360d | 2025-12-22 | 25 | 603 | 5 | 24 | 0 | 605 |
-| last720d | 2024-12-27 | 54 | 1339 | 5 | 59 | 0 | 1289 |
+| 30d | 2026-11-18 | 3 | 75 | 4 | 0 | 0 | 76 |
+| last60d | 2026-10-19 | 6 | 168 | 5 | 0 | 0 | 155 |
+| 90d | 2026-09-19 | 10 | 258 | 5 | 0 | 0 | 253 |
+| last180d | 2026-06-21 | 15 | 389 | 5 | 16 | 0 | 387 |
+| 360d | 2025-12-23 | 26 | 605 | 5 | 24 | 0 | 610 |
+| last720d | 2024-12-28 | 55 | 1344 | 5 | 59 | 0 | 1293 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/checksums.txt) | 1.3 KiB | `other` |
-| [checksums.txt.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/checksums.txt.sig) | 833 B | `other` |
-| [mongodb-atlas-cli_1.60.2_linux_arm64.deb](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_linux_arm64.deb) | 15.8 MiB | `native/linux/arm64` |
-| [mongodb-atlas-cli_1.60.2_linux_arm64.deb.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_linux_arm64.deb.sig) | 833 B | `native/linux/arm64` |
-| [mongodb-atlas-cli_1.60.2_linux_arm64.rpm](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_linux_arm64.rpm) | 15.8 MiB | `native/linux/arm64` |
-| [mongodb-atlas-cli_1.60.2_linux_arm64.rpm.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_linux_arm64.rpm.sig) | 833 B | `native/linux/arm64` |
-| [mongodb-atlas-cli_1.60.2_linux_arm64.tar.gz](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_linux_arm64.tar.gz) | 15.8 MiB | `native/linux/arm64` |
-| [mongodb-atlas-cli_1.60.2_linux_arm64.tar.gz.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_linux_arm64.tar.gz.sig) | 833 B | `native/linux/arm64` |
-| [mongodb-atlas-cli_1.60.2_linux_x86_64.deb](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_linux_x86_64.deb) | 17.4 MiB | `native/linux/x64` |
-| [mongodb-atlas-cli_1.60.2_linux_x86_64.deb.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_linux_x86_64.deb.sig) | 833 B | `native/linux/x64` |
-| [mongodb-atlas-cli_1.60.2_linux_x86_64.rpm](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_linux_x86_64.rpm) | 17.5 MiB | `native/linux/x64` |
-| [mongodb-atlas-cli_1.60.2_linux_x86_64.rpm.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_linux_x86_64.rpm.sig) | 833 B | `native/linux/x64` |
-| [mongodb-atlas-cli_1.60.2_linux_x86_64.tar.gz](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_linux_x86_64.tar.gz) | 17.5 MiB | `native/linux/x64` |
-| [mongodb-atlas-cli_1.60.2_linux_x86_64.tar.gz.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_linux_x86_64.tar.gz.sig) | 833 B | `native/linux/x64` |
-| [mongodb-atlas-cli_1.60.2_macos_arm64.zip](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_macos_arm64.zip) | 17.0 MiB | `native/darwin/arm64` |
-| [mongodb-atlas-cli_1.60.2_macos_x86_64.zip](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_macos_x86_64.zip) | 18.7 MiB | `native/darwin/x64` |
-| [mongodb-atlas-cli_1.60.2_windows_x86_64.msi](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_windows_x86_64.msi) | 17.9 MiB | `native/win/x64` |
-| [mongodb-atlas-cli_1.60.2_windows_x86_64.zip](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas-cli_1.60.2_windows_x86_64.zip) | 18.2 MiB | `native/win/x64` |
-| [mongodb-atlas_1.60.2_linux_all.deb](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas_1.60.2_linux_all.deb) | 590 B | `other` |
-| [mongodb-atlas_1.60.2_linux_all.deb.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas_1.60.2_linux_all.deb.sig) | 833 B | `other` |
-| [mongodb-atlas_1.60.2_linux_all.rpm](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas_1.60.2_linux_all.rpm) | 1.4 KiB | `other` |
-| [mongodb-atlas_1.60.2_linux_all.rpm.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/mongodb-atlas_1.60.2_linux_all.rpm.sig) | 833 B | `other` |
-| [sbom.json](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.2/sbom.json) | 151.4 KiB | `other` |
+| [checksums.txt](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/checksums.txt) | 1.3 KiB | `other` |
+| [checksums.txt.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/checksums.txt.sig) | 833 B | `other` |
+| [mongodb-atlas-cli_1.60.3_linux_arm64.deb](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_linux_arm64.deb) | 15.8 MiB | `native/linux/arm64` |
+| [mongodb-atlas-cli_1.60.3_linux_arm64.deb.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_linux_arm64.deb.sig) | 833 B | `native/linux/arm64` |
+| [mongodb-atlas-cli_1.60.3_linux_arm64.rpm](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_linux_arm64.rpm) | 15.8 MiB | `native/linux/arm64` |
+| [mongodb-atlas-cli_1.60.3_linux_arm64.rpm.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_linux_arm64.rpm.sig) | 833 B | `native/linux/arm64` |
+| [mongodb-atlas-cli_1.60.3_linux_arm64.tar.gz](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_linux_arm64.tar.gz) | 15.9 MiB | `native/linux/arm64` |
+| [mongodb-atlas-cli_1.60.3_linux_arm64.tar.gz.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_linux_arm64.tar.gz.sig) | 833 B | `native/linux/arm64` |
+| [mongodb-atlas-cli_1.60.3_linux_x86_64.deb](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_linux_x86_64.deb) | 17.4 MiB | `native/linux/x64` |
+| [mongodb-atlas-cli_1.60.3_linux_x86_64.deb.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_linux_x86_64.deb.sig) | 833 B | `native/linux/x64` |
+| [mongodb-atlas-cli_1.60.3_linux_x86_64.rpm](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_linux_x86_64.rpm) | 17.4 MiB | `native/linux/x64` |
+| [mongodb-atlas-cli_1.60.3_linux_x86_64.rpm.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_linux_x86_64.rpm.sig) | 833 B | `native/linux/x64` |
+| [mongodb-atlas-cli_1.60.3_linux_x86_64.tar.gz](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_linux_x86_64.tar.gz) | 17.4 MiB | `native/linux/x64` |
+| [mongodb-atlas-cli_1.60.3_linux_x86_64.tar.gz.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_linux_x86_64.tar.gz.sig) | 833 B | `native/linux/x64` |
+| [mongodb-atlas-cli_1.60.3_macos_arm64.zip](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_macos_arm64.zip) | 17.0 MiB | `native/darwin/arm64` |
+| [mongodb-atlas-cli_1.60.3_macos_x86_64.zip](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_macos_x86_64.zip) | 18.6 MiB | `native/darwin/x64` |
+| [mongodb-atlas-cli_1.60.3_windows_x86_64.msi](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_windows_x86_64.msi) | 17.9 MiB | `native/win/x64` |
+| [mongodb-atlas-cli_1.60.3_windows_x86_64.zip](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas-cli_1.60.3_windows_x86_64.zip) | 18.1 MiB | `native/win/x64` |
+| [mongodb-atlas_1.60.3_linux_all.deb](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas_1.60.3_linux_all.deb) | 590 B | `other` |
+| [mongodb-atlas_1.60.3_linux_all.deb.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas_1.60.3_linux_all.deb.sig) | 833 B | `other` |
+| [mongodb-atlas_1.60.3_linux_all.rpm](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas_1.60.3_linux_all.rpm) | 1.4 KiB | `other` |
+| [mongodb-atlas_1.60.3_linux_all.rpm.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas_1.60.3_linux_all.rpm.sig) | 833 B | `other` |
+| [sbom.json](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/sbom.json) | 151.2 KiB | `other` |
 
 ## Improve this data
 
@@ -92,4 +92,4 @@ Install metadata for mongodb-atlas-cli lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T09:38:17Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:53:24Z._
