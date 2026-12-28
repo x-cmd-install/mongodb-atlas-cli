@@ -48,12 +48,12 @@ Total: **451,562** lines of code across **2159** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 89 | 7 | 0 | 0 | 91 |
-| last60d | 2026-10-28 | 5 | 179 | 9 | 0 | 0 | 174 |
-| 90d | 2026-09-28 | 10 | 276 | 9 | 0 | 0 | 273 |
-| last180d | 2026-06-30 | 15 | 410 | 9 | 15 | 0 | 414 |
-| 360d | 2026-01-01 | 26 | 635 | 9 | 23 | 0 | 639 |
-| last720d | 2025-01-06 | 55 | 1369 | 9 | 58 | 0 | 1319 |
+| 30d | 2026-11-28 | 2 | 89 | 7 | 0 | 0 | 77 |
+| last60d | 2026-10-29 | 5 | 175 | 9 | 0 | 0 | 151 |
+| 90d | 2026-09-29 | 9 | 268 | 9 | 0 | 0 | 256 |
+| last180d | 2026-07-01 | 15 | 410 | 9 | 15 | 0 | 406 |
+| 360d | 2026-01-02 | 26 | 633 | 9 | 23 | 0 | 631 |
+| last720d | 2025-01-07 | 55 | 1362 | 9 | 58 | 0 | 1318 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for mongodb-atlas-cli lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:18:36Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:12:28Z._
