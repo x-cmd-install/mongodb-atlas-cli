@@ -42,18 +42,18 @@ Total: **451,562** lines of code across **2159** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 185 · **Merged PRs**: 4503 · **Open PRs**: 9 · **Closed issues**: 129 · **Open issues**: 0 · **Commits**: 4556
+- **Releases**: 185 · **Merged PRs**: 4503 · **Open PRs**: 15 · **Closed issues**: 129 · **Open issues**: 0 · **Commits**: 4556
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 89 | 7 | 0 | 0 | 77 |
-| last60d | 2026-10-29 | 5 | 175 | 9 | 0 | 0 | 151 |
-| 90d | 2026-09-29 | 9 | 268 | 9 | 0 | 0 | 256 |
-| last180d | 2026-07-01 | 15 | 410 | 9 | 15 | 0 | 406 |
-| 360d | 2026-01-02 | 26 | 633 | 9 | 23 | 0 | 631 |
-| last720d | 2025-01-07 | 55 | 1362 | 9 | 58 | 0 | 1318 |
+| 30d | 2026-11-29 | 2 | 89 | 13 | 0 | 0 | 77 |
+| last60d | 2026-10-30 | 4 | 174 | 15 | 0 | 0 | 151 |
+| 90d | 2026-09-30 | 9 | 267 | 15 | 0 | 0 | 256 |
+| last180d | 2026-07-02 | 15 | 409 | 15 | 15 | 0 | 406 |
+| 360d | 2026-01-03 | 26 | 633 | 15 | 23 | 0 | 631 |
+| last720d | 2025-01-08 | 55 | 1359 | 15 | 58 | 0 | 1312 |
 
 ## Release assets
 
@@ -83,6 +83,15 @@ Total: **451,562** lines of code across **2159** files in the top 5 languages.
 | [mongodb-atlas_1.60.3_linux_all.rpm.sig](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/mongodb-atlas_1.60.3_linux_all.rpm.sig) | 833 B | `other` |
 | [sbom.json](https://github.com/mongodb/mongodb-atlas-cli/releases/download/v1.60.3/sbom.json) | 151.2 KiB | `other` |
 
+## Distribution status
+
+Reported by **11** distros on [repology.org](https://repology.org/project/mongodb-atlas-cli). **4** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.60.3` | ✅ latest |
+| Nix unstable | `1.60.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for mongodb-atlas-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mongodb-atlas-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -92,4 +101,4 @@ Install metadata for mongodb-atlas-cli lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:12:28Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:03:10Z._
