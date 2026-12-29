@@ -80,9 +80,9 @@
 - repo: nix_unstable
   srcname: mongodb-atlas-cli
   visiblename: mongodb-atlas-cli
-  version: 1.60.2
+  version: 1.60.3
   origversion: null
-  status: outdated
+  status: newest
   summary: CLI utility to manage MongoDB Atlas from the terminal
   maintainers:
     - iamanaws@httpd.dev
